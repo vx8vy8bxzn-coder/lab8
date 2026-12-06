@@ -1,0 +1,25 @@
+[project]
+name = "lab8-lukyanova-score"
+version = "0.1.0"
+description = "Проверка оценок по стобалльной шкале"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [{name = "Лукьянова Юлия Владимировна"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/vx8vy8bxzn-coder/lab8"
+
+[tool.poetry]
+packages = [{include = "lab8_score", from = "src"}]
+
+[tool.poetry.group.dev.dependencies]
+pytest = ">=8.4,<9"
+flake8 = ">=7.3,<8"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["poetry-core>=2.2,<3"]
+build-backend = "poetry.core.masonry.api"
