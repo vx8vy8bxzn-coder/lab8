@@ -54,7 +54,9 @@ print(score.points)  # 85
 | Workflow name | `publish.yml` |
 | Environment name | `testpypi` |
 
-После успешной публикации пакет можно проверить так:
+Версия 0.1.0 опубликована на [TestPyPI](https://test.pypi.org/project/lab8-lukyanova-score/0.1.0/).
+Сборка и загрузка видны в [GitHub Actions](https://github.com/vx8vy8bxzn-coder/lab8/actions/runs/47676881339).
+Установку и работу класса можно проверить так:
 
 ```bash
 python -m pip install --index-url https://test.pypi.org/simple/ --no-deps lab8-lukyanova-score==0.1.0
